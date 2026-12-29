@@ -24,7 +24,7 @@ func arithmetic() {
 	c = a * b
 	fmt.Printf("第三行 - c 的值为 %d\n", c) // 输出: 210
 	c = a / b
-	fmt.Printf("第四行 - c 的值为 %d\n", c) // 输出: 2
+	fmt.Printf("第四行 - c 的值为 %d\n", c) // 输出: 2（两个整数相除会直接截断结果的小数点）
 	c = a % b
 	fmt.Printf("第五行 - c 的值为 %d\n", c) // 输出: 1
 	a++
@@ -64,8 +64,8 @@ func relation() {
 
 // 逻辑运算符
 /*
-	&&	逻辑与  如果两边的操作数都是 true，则条件为 true，否则为 false
-	||	逻辑或  如果两边的操作数有一个为 true，则条件为 true，否则为 false
+	&&（and 逻辑与  如果两边的操作数都是 true，则条件为 true，否则为 false
+	|| (or)	逻辑或  如果两边的操作数有一个为 true，则条件为 true，否则为 false
 	!	逻辑非  用于反转操作数的布尔值，如果条件为 true，则逻辑非运算符将其变为 false，否则为 true
 */
 func logic() {
