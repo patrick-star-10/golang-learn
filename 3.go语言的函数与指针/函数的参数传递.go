@@ -10,7 +10,7 @@ func intparameter() {
 	changeIntVal(a)
 	fmt.Printf("2.changeIntVal函数调用后:变量a的内存地址:%p,值为%v \n\n", &a, a)
 	changeIntPtr(&a)
-	fmt.Printf("3.changeIntVal函数调用后:变量a的内存地址:%p,值为%v \n\n", &a, a)
+	fmt.Printf("3.changeIntPtr函数调用后:变量a的内存地址:%p,值为%v \n\n", &a, a)
 }
 func changeIntVal(a int) {
 	fmt.Printf("---------changeIntVal函数内:值参数a的内存地址:%p,值为%v\n", &a, a)
@@ -30,6 +30,7 @@ func sliceparameter() {
 	fmt.Printf("2.changeSliceVal函数调用后:变量a的内存地址是:%p,值为%v\n\n", &a, a)
 	changeSlicePtr(&a)
 	fmt.Printf("3.changeSlicePtr函数调用后:变量a的内存地址是:%p,值为%v\n\n", &a, a)
+	fmt.Println(a)
 }
 func changeSliceVal(a []int) {
 	fmt.Printf("------------changeSliceVal函数内:值参数a的内存地址是:%p,值为%v\n", &a, a)

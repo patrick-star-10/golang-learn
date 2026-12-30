@@ -1,5 +1,5 @@
 package main
 
 func main() {
-	complexprint()
+	price(true, 20, 4, 3, "patrick")
 }
